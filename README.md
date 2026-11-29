@@ -1,4 +1,4 @@
-# localcodeeval
+# LocalCodeEval
 
 
 **Which small local code model is good enough, and how sure can we be?**
